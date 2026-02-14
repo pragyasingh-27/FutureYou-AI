@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #667eea, #764ba2);
+    color: white;
+    text-align: center;
+    padding-top: 50px;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+form {
+    background: white;
+    color: black;
+    padding: 30px;
+    border-radius: 15px;
+    width: 350px;
+    margin: auto;
+}
+
+select, button {
+    padding: 10px;
+    width: 100%;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+button {
+    background-color: #667eea;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #5a67d8;
+}
+
+a {
+    color: yellow;
+}

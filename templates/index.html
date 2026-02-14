@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FutureYou - Career AI</title>
+<link rel="stylesheet"
+ href="{{ url_for('static',filename='style.css') }}">
+</head>
+<body>
+    <h1>FutureYou - AI Career Recommender</h1>
+    <form method="POST">
+        <label>Interest:</label>
+        <select name="interest">
+            <option>Tech</option>
+            <option>Design</option>
+            <option>Research</option>
+            <option>Business</option>
+        </select>
+
+        <br><br>
+
+        <label>Main Skill:</label>
+        <select name="skill">
+            <option>Coding</option>
+            <option>Creativity</option>
+            <option>Maths</option>
+            <option>Communication</option>
+        </select>
+
+        <br><br>
+
+        <label>Work Style:</label>
+        <select name="work_style">
+            <option>Remote</option>
+            <option>Office</option>
+            <option>Hybrid</option>
+        </select>
+
+        <br><br>
+
+        <button type="submit">Get Recommendation</button>
+    </form>
+</body>
+</html>
